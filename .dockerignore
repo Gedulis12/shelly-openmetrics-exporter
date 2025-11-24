@@ -1,4 +1,11 @@
 *
 .*
+!go.mod
+!go.sum
+!*.go
 !dist/
 !shelly-openmetrics-exporter
+!shelly/
+!shelly_detect/
+!shelly_v1/
+!shelly_v2/
